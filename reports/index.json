@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261210-210052-mdkn",
+      "title": "The Bloöp",
+      "commanders": [
+        "The Bloöp"
+      ],
+      "guild": {
+        "id": "FE69A624-2F37-F111-BB22-12396678E461",
+        "name": "Kopi Siew",
+        "tag": "DIE"
+      },
+      "dateStart": "2026-12-10T13:00:52.000Z",
+      "dateEnd": "2026-12-10T14:06:47.010Z",
+      "dateLabel": "12/10/2026, 9:00:52 PM - 12/10/2026, 10:06:47 PM",
+      "url": "https://trail-1117.github.io/DIE_WvW_Logs/?report=20261210-210052-mdkn",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 10,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 34
+      }
+    },
+    {
       "id": "20261208-210553-wkr0",
       "title": "The Bloöp",
       "commanders": [
