@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261211-210146-gct0",
+      "title": "Aryna Outglow",
+      "commanders": [
+        "Aryna Outglow"
+      ],
+      "guild": {
+        "id": "FE69A624-2F37-F111-BB22-12396678E461",
+        "name": "Kopi Siew",
+        "tag": "DIE"
+      },
+      "dateStart": "2026-12-11T13:01:46.000Z",
+      "dateEnd": "2026-12-11T15:19:39.524Z",
+      "dateLabel": "12/11/2026, 9:01:46 PM - 12/11/2026, 11:19:39 PM",
+      "url": "https://trail-1117.github.io/DIE_WvW_Logs/?report=20261211-210146-gct0",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 8,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 54
+      }
+    },
+    {
       "id": "20261210-210052-mdkn",
       "title": "The Bloöp",
       "commanders": [
